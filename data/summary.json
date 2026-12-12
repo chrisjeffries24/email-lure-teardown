@@ -1,0 +1,119 @@
+{
+  "message": {
+    "from_display_and_address": "\" 'HUK-COBURG®' \" <info@ldovgj41.imedicationcenter.za.com>",
+    "from_domain": "ldovgj41.imedicationcenter.za.com",
+    "return_path": "<2096-540138@imedicationcenter.za.com>",
+    "envelope_domain": "imedicationcenter.za.com",
+    "message_id": "<q0dwtro06z.7ld3vkw7xz.taeoi16vgf.javamail.tomcat@pdr8-services-05v.prod.fex1aexon0.org>",
+    "date_header": "Fri, 11 Dec 2026 19:17:47 +0000.2096-540138",
+    "top_level_content_type": "multipart/report",
+    "looks_like_bounce_structure": true,
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": null,
+      "client_ip": "91.99.103.236"
+    },
+    "received_hops": 3,
+    "dkim_signatures": [
+      "rsa-sha1"
+    ],
+    "has_domainkey_signature": true,
+    "link_count": 4,
+    "link_hosts": {
+      "storage.googleapis.com": 4
+    },
+    "link_pages": {
+      "storage.googleapis.com/dmnusfclick/fotografasvestuvemsshop.html": 3,
+      "storage.googleapis.com/dmnusfclick/dmnusfclick.html": 1
+    },
+    "html_image_tags": 0,
+    "html_wrapped_in_one_link": true,
+    "numbers_seen_in_more_than_one_place": {
+      "149753": [
+        "link 1",
+        "link 2",
+        "link 3",
+        "link 4",
+        "plain-text part",
+        "subject"
+      ],
+      "2096": [
+        "link 1",
+        "link 2",
+        "link 3",
+        "link 4",
+        "plain-text part",
+        "return-path"
+      ],
+      "540138": [
+        "link 1",
+        "link 2",
+        "link 3",
+        "link 4",
+        "plain-text part",
+        "return-path"
+      ],
+      "1840": [
+        "link 1",
+        "link 2",
+        "link 3",
+        "link 4",
+        "plain-text part"
+      ],
+      "183891": [
+        "link 1",
+        "link 2",
+        "link 3",
+        "link 4"
+      ]
+    },
+    "recipient_name_in_plain_text": true,
+    "recipient_name_in_subject": true
+  },
+  "dns": {
+    "domain": "imedicationcenter.za.com",
+    "name_servers": [
+      "coleman.ns.cloudflare.com.",
+      "ruth.ns.cloudflare.com."
+    ],
+    "apex_has_address": false,
+    "apex_has_mx": false,
+    "spf_ip4_count": 32,
+    "spf_ends_with": "~all",
+    "sending_ip_listed_in_spf": true,
+    "spf_networks": [
+      [
+        "AS24940 HETZNER-AS - Hetzner Online GmbH, DE",
+        10
+      ],
+      [
+        "AS12876 AS12876 - Scaleway SAS, FR",
+        8
+      ],
+      [
+        "AS16276 OVH - OVH SAS, FR",
+        7
+      ],
+      [
+        "AS215365 Threatoff - [removed], DE",
+        3
+      ],
+      [
+        "AS215540 GCS-AS - GLOBAL CONNECTIVITY SOLUTIONS LLP, GB",
+        2
+      ],
+      [
+        "AS59253 LEASEWEB-APAC-SIN-11 - LEASEWEB SINGAPORE PTE. LTD., SG",
+        1
+      ],
+      [
+        "AS52025 PARADOXNETWORKS-LIMITED - ParadoxNetworks Limited, GB",
+        1
+      ]
+    ],
+    "dkim_key_der_bytes": 162,
+    "random_subdomain_answers": true,
+    "dmarc_record_at_dmarc_label": null
+  }
+}

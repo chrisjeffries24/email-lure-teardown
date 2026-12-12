@@ -1,0 +1,51 @@
+X-Evidence-Note: Redacted copy of one e-mail received on 11 Dec 2026. The recipient's address and user name are replaced with [removed], so the DKIM signature will no longer verify here. The HTML part (originally one base64 block) is reduced to the four links found in it, copied exactly. Nothing else was changed.
+Delivered-To: [removed]@gmail.com
+Received: by 2002:a05:622a:2286:b0:556:5a3d:14e with SMTP id ay6csp617409qtb; Fri, 11 Dec 2026 11:17:48 -0800 (PST)
+X-Received: by 2002:a5d:5d0d:0:b0:4a9:df02:6040 with SMTP id ffacd0b85a97d-4e33a14c8aemr6457439f8f.3.1797016667903; Fri, 11 Dec 2026 11:17:47 -0800 (PST)
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@ldovgj41.imedicationcenter.za.com header.s=smtp header.b=GFrWG1fK; spf=pass (google.com: domain of 2096-540138@imedicationcenter.za.com designates 91.99.103.236 as permitted sender) smtp.mailfrom=2096-540138@imedicationcenter.za.com
+Return-Path: <2096-540138@imedicationcenter.za.com>
+Received: from 000jhgfbnuy.hgfy (static.236.103.99.91.clients.your-server.de. [91.99.103.236]) by mx.google.com with ESMTPS id ffacd0b85a97d-4e33f5f8bc7si6119286f8f.13.2026.12.11.11.17.47 for <[removed]@gmail.com> (version=TLS1 cipher=ECDHE-ECDSA-AES128-SHA bits=128/128); Fri, 11 Dec 2026 11:17:47 -0800 (PST)
+Received-SPF: pass (google.com: domain of 2096-540138@imedicationcenter.za.com designates 91.99.103.236 as permitted sender) client-ip=91.99.103.236;
+Authentication-Results: mx.google.com; dkim=pass header.i=@ldovgj41.imedicationcenter.za.com header.s=smtp header.b=GFrWG1fK; spf=pass (google.com: domain of 2096-540138@imedicationcenter.za.com designates 91.99.103.236 as permitted sender) smtp.mailfrom=2096-540138@imedicationcenter.za.com
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp; d=ldovgj41.imedicationcenter.za.com; h=Date:From:To:Subject:Message-ID:MIME-Version:Content-Type; i=info@ldovgj41.imedicationcenter.za.com; bh=G6gZt6ygdkNEq/dc4ihOcOw+Ob4=; b=GFrWG1fKPT6kenLc4SOS4IgAuMt5aC5d4GerQLR6NB+QLtI9Gr0ZZ3KvevFb+UZiTPRxQgiLqUrw BKB5i/qf+mugaXpo5ZeUs7Gse0xC0Y+gYpAoErhqSna83zBuz1cClFNmH8a3D5vS3zG7WO0RvbT+ zGNBUziAXUh/S8AsPbo=
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp; d=ldovgj41.imedicationcenter.za.com; b=F+BllohMZLzPJCZLu905c2ziRwXzCjIoeT18vqf13WfDwr1ycfiJvv9rgiEe9zGwWYtslgP5FEJj 9m+BJBBQbenLWSllZfGA2ThvzIVBWEm2kdPg77nTy3bI8JlCQtDBhqgeujwP9wSxNkm2ZzHjSYGY 0QH1XJT19fmgckkpnqk=;
+Received: from rlkovoklny.com (ip6-localhost ) by pdr8-services-05v (Postfix) with ESMTP id EPVMM for <[removed]@gmail.com>;1840 2096
+Date: Fri, 11 Dec 2026 19:17:47 +0000.2096-540138
+From: " 'HUK-COBURG®' " <info@ldovgj41.imedicationcenter.za.com>
+To: [removed]@gmail.com
+Subject: [removed]! - sie haben ein Winter-Pannenset von HUK-COBURG nur für Sie gewonnen 🎁 ID#149753
+Message-ID: <q0dwtro06z.7ld3vkw7xz.taeoi16vgf.javamail.tomcat@pdr8-services-05v.prod.fex1aexon0.org>
+MIME-Version: 1.0
+Content-Type: multipart/report; boundary="91.99.103.236"; report-type=delivery-status
+
+--91.99.103.236
+Content-Type: multipart/related; boundary="static.236.103.99.91.clients.your-server.de"
+
+--static.236.103.99.91.clients.your-server.de
+Content-Type: multipart/alternative; boundary="srv_2370"
+
+--srv_2370
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Top Stories of the Day: Sep 0, 2019
+
+103882302891885308
+149753-1840-2096-540138-11-[removed]
+-----
+
+If you believe this has been sent to you in error, please safely unsubscrib=
+e
+--srv_2370
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 8bit+
+
+<html><body>
+<a href="https://storage.googleapis.com/dmnusfclick/fotografasvestuvemsshop.html#4ETNHR149753xCxd1840iaebbqkexf2096VDTDTGPSMZEBIUI540138HPGH183891u11" target="_blank" style="color:black; text-decoration:none; display:block;">(in the original this link wraps the whole message, closing just before the end of the body)</a>
+<a href="https://storage.googleapis.com/dmnusfclick/fotografasvestuvemsshop.html#4rJpjV149753HBkG1840vxglmvkbwz2096PORWKVVOSNJFPBZ540138LSEF183891w11">Mein Winter Kit sichern</a>
+<a href="https://storage.googleapis.com/dmnusfclick/fotografasvestuvemsshop.html#4FqvcV149753bMNx1840nfjbirdrbl2096VMPNDTEJMIZHOBK540138RQSF183891u11">Exklusives Angebot jetzt nutzen</a>
+<a href="https://storage.googleapis.com/dmnusfclick/dmnusfclick.html#5tEHxm149753EyrZ1840pwrbpovvct2096XBHJOSULBGCUNIY540138ZQIJ183891X11">hier abmelden</a>
+</body></html>
+--srv_2370--
+--static.236.103.99.91.clients.your-server.de--
+--91.99.103.236--
